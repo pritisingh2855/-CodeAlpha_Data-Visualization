@@ -23,6 +23,7 @@ pip install pandas matplotlib jupyter ipykernel
 
 ### Project structure
 
+```
 DATA_VISUALIZATION/
 │── DATA/
 │ ├── co2_renewables_gdp_1990_2024.csv
@@ -36,6 +37,7 @@ DATA_VISUALIZATION/
 │ └── co2_portfolio_project.ipynb # Jupyter Notebook (reproducible analysis)
 │── requirements.txt
 │── README.md
+```
 
 🚀 Usage
 
